@@ -17,6 +17,7 @@ A robust REST API service that bridges PostgreSQL with Groq LLM API to provide a
 - [Error Handling Strategy](#4️⃣-error-handling-strategy)
 - [How to Run the Project](#5️⃣-how-to-run-the-project)
 - [API Documentation](#-api-documentation)
+- [Screenshots](#-screenshots) 
 - [Testing](#-testing)
 - [Project Structure](#-project-structure)
 
