@@ -913,6 +913,93 @@ curl -X DELETE "http://localhost:8000/articles/1"
 - Alternative documentation format
 - Better for reading full API specs
 
+## 📸 Screenshots
+
+### Swagger UI - Interactive API Documentation
+![Swagger UI](screenshots/01-swagger-ui.png)
+
+*All 4 RESTful endpoints visible in the interactive Swagger UI interface.*
+
+---
+
+### Create Article with AI Summary (POST)
+![POST Request Success](screenshots/02-post-request_1.png)
+![POST Request Success](screenshots/02-post-request_2.png)
+![POST Request Success](screenshots/02-post-request_3.png)
+
+*Article successfully created with AI-generated 3-sentence summary. Returns `201 Created` status.*
+
+---
+
+### Retrieve Article (GET)
+![GET Request](screenshots/03-get-request_1.png)
+![GET Request](screenshots/03-get-request_2.png)
+![GET Request](screenshots/03-get-request_3.png)
+
+*Retrieved article with all details including AI summary. Returns `200 OK` status.*
+
+---
+
+### Update Article (PUT)
+![PUT Request](screenshots/04-put-request_1.png)
+![PUT Request](screenshots/04-put-request_2.png)
+
+*Article updated successfully. Content changes trigger automatic summary regeneration. Returns `200 OK` status.*
+
+---
+
+### Delete Article (DELETE)
+![DELETE Request](screenshots/05-delete-request_1.png)
+![DELETE Request](screenshots/05-delete-request_2.png)
+![DELETE Request](screenshots/05-delete-request_3.png)
+
+*Article permanently deleted from database. Returns `204 No Content` status.*
+
+---
+
+### Error Handling - 404 Not Found
+![404 Error](screenshots/06-error-404.png)
+
+*Attempting to access non-existent article returns proper 404 error.*
+
+---
+
+### Error Handling - 409 Conflict
+![409 Conflict](screenshots/07-error-409.png)
+
+*Duplicate URL submission rejected with 409 Conflict status.*
+
+---
+
+### Error Handling - 422 Validation Error
+![422 Validation Error](screenshots/08-error-422.png)
+
+*Invalid input data (empty title, short content, bad URL) returns detailed validation errors.*
+
+---
+
+### Test Suite Results
+![All Tests Passing](screenshots/09-tests-passing.png)
+
+*Complete test suite with 27 tests passing, achieving 93% code coverage.*
+
+---
+
+### Database Schema
+![PostgreSQL Database](screenshots/10-database.png)
+
+*Articles table in PostgreSQL showing indexed columns and stored data.*
+
+---
+
+### Health Check Endpoint
+![Health Check](screenshots/11-health-check.png)
+
+*API health status showing database connectivity and environment configuration.*
+
+---
+
+
 ---
 
 ## 🧪 Testing
@@ -1209,9 +1296,9 @@ This project is created as a take-home assessment for a Backend Engineer positio
 ## 👤 Author
 
 **Your Name**  
-Email: your.email@example.com  
-GitHub: [@yourusername](https://github.com/yourusername)  
-LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+Email: santhosharun31@example.com  
+GitHub: (https://github.com/santhosharun18)  
+LinkedIn: https://www.linkedin.com/in/santhosh-d-2a6ba3221
 
 ---
 
